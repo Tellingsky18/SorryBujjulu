@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#fdf2f4">
+  <title>Sorry Bujjulu ❤️</title>
+
+  <!-- Romantic Apology Favicon Suite (Large, Bold & Crisp) -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=2">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
+
+  <!-- Google Fonts: Pacifico & Nunito for handmade kawaii romantic aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800;900&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Romantic Atmosphere: dreamy bokeh, soft drifting clouds, glowing stars & rose petals -->
+  <div class="sky-elements" aria-hidden="true">
+    <!-- Romantic Dreamy Bokeh Glows -->
+    <div class="bokeh bokeh-1"></div>
+    <div class="bokeh bokeh-2"></div>
+    <div class="bokeh bokeh-3"></div>
+    <div class="bokeh bokeh-4"></div>
+
+    <!-- Soft Ambient Warm Clouds -->
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+
+    <!-- Delicate Twinkling Night Stars -->
+    <div class="star star-1">✦</div>
+    <div class="star star-2">★</div>
+    <div class="star star-3">✦</div>
+    <div class="star star-4">★</div>
+    
+    <!-- Floating Sparkles & Gentle Petals -->
+    <div class="sparkle sparkle-1">✨</div>
+    <div class="sparkle sparkle-2">🌸</div>
+    <div class="sparkle sparkle-3">✨</div>
+    <div class="sparkle sparkle-4">🌹</div>
+    <div class="sparkle sparkle-5">✨</div>
+  </div>
+
+  <!-- Warm romantic radial aura behind main cards -->
+  <div class="romantic-backlight" aria-hidden="true"></div>
+
+  <!-- Ambient Floating Hearts & Petals Container -->
+  <div id="floating-hearts-container" aria-hidden="true"></div>
+
+  <!-- Background Music Audio Element (for user's custom our-song.mp3) -->
+  <audio id="bg-music" src="assets/our-song.mp3" preload="auto" loop></audio>
+
+  <!-- Top Controls: Theme Toggle & Sound Toggle -->
+  <div class="top-bar-controls">
+    <button id="theme-toggle" class="control-btn theme-toggle-btn" aria-label="Toggle dark/light theme" title="Toggle romantic night theme">
+      <span class="theme-icon">🌙</span>
+      <span class="theme-text">Night</span>
+    </button>
+
+    <button id="sound-toggle" class="control-btn audio-toggle-btn" aria-label="Toggle ambient sound and music" title="Toggle sound and music">
+      <span class="sound-icon">🔔</span>
+      <span class="sound-text">Sound: ON</span>
+    </button>
+  </div>
+
+  <!-- ================= PROMISE MODAL POPUP ================= -->
+  <div id="promise-modal" class="promise-modal-overlay hidden" aria-hidden="true" role="dialog" aria-labelledby="promise-title">
+    <div class="promise-modal-backdrop"></div>
+    <div class="promise-card card-glow-ambient">
+      <div class="washi-tape washi-pink"></div>
+      
+      <div class="promise-character" aria-hidden="true">
+        <span class="promise-bear">🧸</span>
+        <span class="promise-heart-pulse">💗</span>
+        <span class="promise-sparkle-left">✨</span>
+        <span class="promise-sparkle-right">✨</span>
+      </div>
+
+      <h2 id="promise-title" class="promise-title">Promise me 💗</h2>
+
+      <p class="promise-text">
+        Promise me that you read this whole letter without skipping anything 🥺💌
+      </p>
+
+      <div class="promise-decorations" aria-hidden="true">
+        <span>🌸</span> <span>✦</span> <span>🧸</span> <span>✦</span> <span>🌸</span>
+      </div>
+
+      <button id="btn-promise-accept" class="btn btn-primary btn-promise">
+        <span>I Promise 💗</span>
+      </button>
+    </div>
+  </div>
+
+  <main class="app-container">
+    <!-- Progress Dots / Scrapbook Bookmark -->
+    <div class="scrapbook-tracker" aria-label="Story progress">
+      <span class="tracker-dot active" data-scene="1" title="Scene 1: Introduction"></span>
+      <span class="tracker-dot" data-scene="3" title="Scene 2: Secret Envelope"></span>
+      <span class="tracker-dot" data-scene="4" title="Scene 3: Love Letter"></span>
+      <span class="tracker-dot" data-scene="5" title="Scene 4: Hug & Forever"></span>
+    </div>
+
+    <!-- ================= SCENE 1: THE OPENING ================= -->
+    <section id="scene-1" class="scene active" aria-labelledby="scene1-heading">
+      <div class="scrapbook-card tape-top card-glow-ambient">
+        <div class="washi-tape washi-pink"></div>
+        <div class="stamp-badge">SPECIAL DELIVERY FOR BUJJULU 💌</div>
+
+        <h1 id="scene1-heading" class="title-bounce">HEY BANGARAM 💗</h1>
+        <p class="subtitle">Someone has a tiny surprise for you...</p>
+
+        <!-- Cute Couple Dolls in Opening (Minnu Bear & Bujjulu Bear with idle breathing) -->
+        <div class="dolls-stage" aria-label="Two cute cartoon bears holding hands">
+          <!-- Boy Teddy Bear (Minnu) -->
+          <div class="character doll-boy">
+            <div class="bear-ear ear-left"></div>
+            <div class="bear-ear ear-right"></div>
+            <div class="head">
+              <div class="blush blush-left"></div>
+              <div class="blush blush-right"></div>
+              <div class="eye eye-left"><div class="pupil"></div></div>
+              <div class="eye eye-right"><div class="pupil"></div></div>
+              <div class="snout">
+                <div class="nose"></div>
+                <div class="mouth happy"></div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="scarf"></div>
+              <div class="arm arm-left"></div>
+              <div class="arm arm-right holding-flower">🌸</div>
+              <div class="leg leg-left"></div>
+              <div class="leg leg-right"></div>
+            </div>
+          </div>
+
+          <!-- Pulsing Romantic Love Heart between them -->
+          <div class="center-heart">
+            <span class="pulse-heart">💖</span>
+          </div>
+
+          <!-- Girl Teddy Bear (Bujjulu) -->
+          <div class="character doll-girl">
+            <div class="bear-ear ear-left pink-ear"></div>
+            <div class="bear-ear ear-right pink-ear"></div>
+            <div class="hair-bow">🎀</div>
+            <div class="head girl-bear-head">
+              <div class="blush blush-left"></div>
+              <div class="blush blush-right"></div>
+              <div class="eye eye-left"><div class="pupil"></div></div>
+              <div class="eye eye-right"><div class="pupil"></div></div>
+              <div class="snout">
+                <div class="nose"></div>
+                <div class="mouth happy"></div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="dress"></div>
+              <div class="arm arm-left"></div>
+              <div class="arm arm-right wave-arm">👋</div>
+              <div class="leg leg-left"></div>
+              <div class="leg leg-right"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button id="btn-open-yes" class="btn btn-primary btn-breathing-glow">
+            <span class="btn-icon">💗</span>
+            <span>YES, OPEN IT 💗</span>
+          </button>
+          <button id="btn-open-no" class="btn btn-secondary btn-wiggle">
+            <span>NOPE 🙄</span>
+          </button>
+        </div>
+
+        <div class="card-footer-doodle">
+          <span>🧸 handmade with all my heart for my Bujjulu 🧸</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SCENE 2: THE PLAYFUL RAGEBAIT ================= -->
+    <section id="scene-2" class="scene" aria-labelledby="scene2-heading">
+      <div class="scrapbook-card dramatic-shake tape-top ragebait-card card-glow-ambient">
+        <div class="washi-tape washi-stripes"></div>
+        <div class="stamp-badge badge-dramatic">EMERGENCY 🚨</div>
+
+        <h2 id="scene2-heading" class="dramatic-title">WHY DID YOU DO THAT??? 😭💔</h2>
+        
+        <!-- Crying Bear Doll with gentle trembling & natural tears -->
+        <div class="crying-doll-wrapper">
+          <div class="character doll-crying">
+            <div class="bear-ear ear-left droopy"></div>
+            <div class="bear-ear ear-right droopy"></div>
+            <div class="head sad-head">
+              <!-- Animated Tear Streams -->
+              <div class="tear-stream tear-left">
+                <span class="tear-drop d1">💧</span>
+                <span class="tear-drop d2">💧</span>
+              </div>
+              <div class="tear-stream tear-right">
+                <span class="tear-drop d1">💧</span>
+                <span class="tear-drop d2">💧</span>
+              </div>
+              <div class="blush blush-left sad-blush"></div>
+              <div class="blush blush-right sad-blush"></div>
+              <div class="eye crying-eye eye-left">&gt;&lt;</div>
+              <div class="eye crying-eye eye-right">&gt;&lt;</div>
+              <div class="snout">
+                <div class="nose"></div>
+                <div class="mouth sad-mouth"></div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="broken-heart-badge">💔</div>
+              <div class="arm arm-left paw-covering"></div>
+              <div class="arm arm-right paw-covering"></div>
+              <div class="leg leg-left"></div>
+              <div class="leg leg-right"></div>
+            </div>
+          </div>
+          <div class="tear-puddle"></div>
+        </div>
+
+        <!-- Custom Telugu-English Dialogue Hierarchy -->
+        <div class="dramatic-dialogue">
+          <p class="dialogue-line dialogue-sub">“Enduku nanna ala chesthunav Chuduchu kada 😭?”</p>
+          <p class="dialogue-line dialogue-loud">“Nuvu ala ante Tatukolenu nanna. !”</p>
+          <p class="dialogue-line dialogue-plea">"Please try again..." 🥺</p>
+          <p class="dialogue-line dialogue-hint">"You are making me cry. 🥺"</p>
+        </div>
+
+        <div class="button-group">
+          <button id="btn-forgive-listen" class="btn btn-primary btn-pulsing">
+            <span>OKAY OKAY, I'LL LISTEN 💗</span>
+          </button>
+        </div>
+
+        <div class="card-footer-doodle">
+          <span>🧸 forgiveness is cute & highly recommended 🧸</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SCENE 3: THE ENVELOPE ================= -->
+    <section id="scene-3" class="scene" aria-labelledby="scene3-heading">
+      <div class="envelope-scene-wrapper">
+        <h2 id="scene3-heading" class="envelope-instruction">
+          Tap the envelope to open your letter ✨
+        </h2>
+        <p class="envelope-hint">Carefully sealed with love & taped by hand</p>
+
+        <!-- Interactive 3D Paper Envelope with subtle glow and floating heart -->
+        <div id="interactive-envelope" class="envelope-container" role="button" tabindex="0" aria-label="Click to open letter envelope">
+          <div class="envelope-floating-aura" aria-hidden="true"></div>
+          <div class="envelope">
+            <!-- Front folds and Flap -->
+            <div class="envelope-flap" id="envelope-flap"></div>
+            <div class="envelope-paper-back"></div>
+
+            <!-- Sliding Letter peek preview -->
+            <div class="letter-peek" id="letter-peek">
+              <div class="peek-lines">
+                <span class="line"></span>
+                <span class="line short"></span>
+              </div>
+              <div class="peek-stamp">💌</div>
+            </div>
+
+            <div class="envelope-pocket"></div>
+
+            <!-- Sticker / Handwritten Label for Bujjulu -->
+            <div class="envelope-label">
+              <div class="washi-tape washi-mini"></div>
+              <span class="label-handwritten">For my Bangaram Bujjulu 🌸</span>
+            </div>
+
+            <!-- Heart Wax Seal with Soft Glow -->
+            <div class="heart-seal" id="heart-seal" title="Wax seal">
+              <span class="seal-icon">❤️</span>
+            </div>
+
+            <!-- Cute postal sticker -->
+            <div class="airmail-badge">AIR MAIL ✈️</div>
+          </div>
+        </div>
+
+        <div class="click-prompt">
+          <span class="sparkle-finger">👉</span> Tap to unseal! <span class="sparkle-finger">👈</span>
+        </div>
+
+        <!-- Handwritten note beneath the envelope -->
+        <div class="envelope-bottom-note">
+          <p class="note-line1">I'm sorry for the things which I have made you feel really uncomfortable. 🥺</p>
+          <p class="note-line2">I have written some things which are from my heart. 💌</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SCENE 4: PERSONAL APOLOGY LETTER ================= -->
+    <section id="scene-4" class="scene" aria-labelledby="scene4-heading">
+      <div class="letter-unfold-wrapper">
+        <div class="scrapbook-paper-letter card-glow-ambient">
+          <div class="paper-texture-overlay"></div>
+          
+          <div class="letter-header">
+            <div class="date-stamp">A letter from my heart • For Bujjulu 💌 🧸</div>
+            <div class="postmark">
+              <div class="postmark-circle">SPECIAL<br>DELIVERY</div>
+            </div>
+          </div>
+
+          <h2 id="scene4-heading" class="letter-title">Hello Bujjulu!! 💌 🌸</h2>
+
+          <!-- Letter Reading Scroll Container (Smooth scrolling area with reading bottom detection) -->
+          <div class="letter-reading-scroll" id="letter-reading-scroll" tabindex="0" role="region" aria-label="Apology letter content scrollable area">
+            <!-- EXACT TELUGU-ENGLISH APOLOGY LETTER CONTENT (CLEAN UNIFORM COLOR WITH TASTEFUL EMOJIS) -->
+            <div class="letter-body">
+            <p class="greeting letter-paragraph">Hello Bujjulu!! 💌🧸</p>
+
+            <p class="letter-paragraph">I know you are mad at me. I have written some things for you, from the bottom of my heart. ❤️</p>
+
+            <p class="letter-paragraph">Naku telusu nuv na medha chala kopam ga unav ani.</p>
+
+            <p class="letter-paragraph">Nenu opukuntuna kada nene chesina. Nuv em cheyaledhu. Nene chesina anta, nuv em cheyaledhu cheppalanate anta.</p>
+
+            <p class="letter-paragraph">Ninnu aa mood lo nundi bayatiki tesukoni ravalani nanna, nenu ala chesindi ani.</p>
+
+            <p class="letter-paragraph">Nenu ninna nuv anta irritation lo unav ani artham chesukunna. Anduke ninnu aa mood nundi bayatiki tesukoni, navvinchi, malli na degariki tesukundam ani ala chesina. Kani ninnu uncomfortable ga feel cheyinchadam na intention asala kadu. 🥺</p>
+
+            <p class="letter-paragraph">Naku artham ayendi kanna. Nuv ela undalo alane unta. Neeku limits unte, avi nenu respect chestha. Nuv comfortable ga unde vidham ga neetho matladatha. ❤️</p>
+
+            <p class="letter-paragraph">Ante kani ninnu badhapedithe naku em vasthadi nanna? 😭 Ninnu badhapettadam valla naku em happiness vasthundi cheppu.</p>
+
+            <p class="letter-paragraph">Ninnu urike ibbandi pettanu inka.</p>
+
+            <div class="paragraph-heart-divider">💗 ✦ 🧸 ✦ 💗</div>
+
+            <p class="letter-paragraph">Anav kada ninna, “Natho em chupinchuko, ne emotions ani unte me parents degara chupinchuko” ani. Naku evaru unnaru kanna? Nethone kada nanna nenu free ga, open ga, na heart lo unna feelings share chesukunedi. 😞</p>
+
+            <p class="letter-paragraph">Mari ala antav nuv. Sare, neeku ibbandiga undi kada, nenu inka em chupinchukonu ani anukunna. Kani nanna, nenu neetho open ga undadam ante ninnu burden cheyadam kadu. Nuv comfortable ga unnapude netho share chesukunta. Ne feelings ki kuda nenu space istha. 🤍</p>
+
+            <p class="letter-paragraph">Naku unnavallalo nuv chala special kanna. Anduke netho ne open ga, free ga na heart lo em unna share chesukuntuna, chesukunta kuda.</p>
+
+            <p class="letter-paragraph">Enduku ante, manam life lo chala changes chustham kada nanna. Parents mana life lo chala important. Vallani nenu eppatiki respect chestha. Kani mana future lo manam kuda okariki okaram support ga undali ani na heart lo chala korika undi. 🫂</p>
+
+            <p class="letter-paragraph">Eppudu manaki pillalu unaru anuko nanna, vallaki kuda oka stage vachaka valla life vallu chusukuntaru kada. Appudu kuda manam okariki okaram support ga undali ani nenu anukuntuna.</p>
+
+            <p class="letter-paragraph">Ikada parents ni takuva chesi matladatam ledhu nenu. Nijalu chepthuna nenu neku. Na feelings neetho share chesukuntuna anthe.</p>
+
+            <div class="paragraph-heart-divider">🌸 ✦ 🫂 ✦ 🌸</div>
+
+            <p class="letter-paragraph">Kani naku okate badha ga untundi. Enduku vasthundo neku, “NAKU VADHU, NUV NAKU VADHU, EE RELATION APEDAM INKA ANI” ani cheppinappudu. 💔</p>
+
+            <p class="letter-paragraph">Manam promise kuda chesukunam kada, okariki okaram easy ga vadulukokudadhu ani.</p>
+
+            <p class="letter-paragraph">Ayna naku artham ayendi kanna. Nuv ela undalo ala unta. Sare aa, inkosari na valla neeku ibbandi undakunda nenu chusukunta.</p>
+
+            <p class="letter-paragraph">Nijanga chala sorry nanna. Eppatiki repeat kadu ani cheppadam kanna, na actions tho prove chestha. Ninnu uncomfortable ga feel cheyinche things repeat cheyakunda nenu careful ga unta.</p>
+
+            <p class="letter-paragraph">Dha hug chesukundam nanna. 🫂 Manam elano LDR lo unam. Kanisam ila virtual ga aina okasari hug chesukundam. Ninnu pakkana kurchopettukoni, em matladakunda just hug chesukovali anipisthundi. ❤️</p>
+
+            <p class="letter-paragraph"><strong>EPATIKI CHEYANU NANNA NINNU ILA. SRY NIJANGA.</strong> 🥺</p>
+
+            <p class="letter-paragraph">Asala eppudu, eppatiki ila kakunda nenu chusukunta. Naku telusu na medha asala nammakam ledhu neku ani. But I'm trying to give you the best in what I have.</p>
+
+            <p class="letter-paragraph">Na maata teeru nachadam ledhu kada, nenu change chesukunta. Ninnu hurt chese vidham ga matladakunda, calm ga matladadam nerchukunta.</p>
+
+            <p class="letter-paragraph">Nuv nannu artham chesukuntav anukunna, kani ila misunderstand chesukuntav anukole kanna. Ayna nedi kadu nanna mistake. Mistake nadi. Nenu chesina things ki responsibility nene teesukunta.</p>
+
+            <p class="letter-paragraph">Nuv nenu lekunda kuda happy ga undali kanna. Na valla neeku ibbandi avvakudadhu. Nenu change avtha le kanna. Promise kuda vesav kada, nenu vadhu ani. Nenu kuda na mistakes ni correct chesukunta. ❤️</p>
+
+            <div class="paragraph-heart-divider">💖 ✦ 🐻 ✦ 💖</div>
+
+            <p class="letter-paragraph"><strong>Na Bangaram kada, vasthadi na degariki dha.</strong> 😭💗</p>
+
+            <p class="letter-paragraph">Nijanga sorry nanna. Okkasari nannu nammu. Nenu inka better avtha. Nuv na meedha trust malli build chesukune varaku patience ga unta. Ninnu words tho matrame kakunda, na actions tho kuda happy ga feel cheyistha.</p>
+
+            <p class="letter-paragraph">Dha nanna, manchiga undam. Nenu chepthuna, ninnu gelakanu asala. Ninnu uncomfortable ga feel cheyanu. Manchiga chusukunta nanna, ninnu. Ne feelings ni respect chestha. ❤️🧸</p>
+
+            <p class="letter-paragraph">Kani okariki okaram vadhili undalem kada nanna? Dha, manam calm ga matladukundam. Okarini okaram artham chesukundam. Godavalu vachina, love and respect tho solve chesukundam. 🫂</p>
+
+            <p class="letter-paragraph">Naku nijanga anipinchindi neku chepthuna nanna.</p>
+
+            <p class="letter-paragraph">I'm sorry, my Bujjulu. 💌</p>
+
+            <p class="letter-paragraph">Thank you for being in my life. Nuv na life lo chala special. Ninnu hurt chesina moments kanna, ninnu happy ga chusina moments ekkuva undela nenu try chestha.</p>
+
+            <p class="letter-paragraph"><strong>Manaki ee godavalu set kavu nanna.</strong><br><strong>Eni vachina na Bangarame nuv.</strong> ❤️</p>
+
+            <p class="letter-paragraph sign-off">
+              Forever your Minnu. 🧸💗<br>
+              From Minnu.
+            </p>
+          </div>
+          <!-- END EXACT TELUGU-ENGLISH APOLOGY LETTER CONTENT -->
+
+          <div class="letter-decorations">
+            <div class="pressed-flower">🌸</div>
+            <div class="doodle-heart">💖</div>
+            <div class="doodle-stars">✨ ✦ ✨</div>
+          </div>
+
+          <!-- Bottom sentinel marker to detect reaching the end of the letter -->
+          <div id="letter-bottom-marker" class="letter-bottom-marker" aria-hidden="true"></div>
+        </div>
+        <!-- END letter-reading-scroll -->
+
+        <div class="letter-actions">
+          <button id="btn-to-surprise" class="btn btn-primary btn-sparkle btn-locked" disabled aria-disabled="true">
+            <span>ONE LAST SURPRISE ✨</span>
+          </button>
+          <div id="letter-read-status" class="letter-read-status" aria-live="polite">
+            <span class="status-icon">🔒</span>
+            <span class="status-text">Read every word, my Bujjulu 🥺💗</span>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SCENE 5: THE FINAL SURPRISE (LDR HUG FOR MINNULU WITH REALISTIC PLUSH BEARS) ================= -->
+    <section id="scene-5" class="scene" aria-labelledby="scene5-heading">
+      <div class="scrapbook-card final-card tape-top card-glow-ambient">
+        <div class="washi-tape washi-lavender"></div>
+        <div class="stamp-badge">ACROSS THE MILES ✈️💫</div>
+
+        <!-- Long Distance Relationship Meter / Map Connection -->
+        <div class="ldr-distance-meter">
+          <div class="location-pin pin-left">
+            <span class="pin-icon">📍</span>
+            <span class="pin-name">Minnu</span>
+          </div>
+          <div class="distance-line">
+            <div class="plane-flight">✈️</div>
+            <div class="travel-heart" id="travel-heart">💖</div>
+            <div class="signal-waves">〰️ 〰️ 〰️</div>
+          </div>
+          <div class="location-pin pin-right">
+            <span class="pin-icon">📍</span>
+            <span class="pin-name">Minnulu</span>
+          </div>
+        </div>
+
+        <!-- Complete Two Realistic Plush Teddy Bears Hug Stage (Minnu Bear & Minnulu Bear) -->
+        <div class="hug-stage" id="hug-stage" aria-label="Minnu teddy bear and Minnulu teddy bear hugging each other in a realistic warm embrace">
+          
+          <!-- LEFT BEAR (Minnu Teddy Bear: Warm Golden Honey Plush) -->
+          <div class="plush-bear bear-minnu" id="hug-char-left">
+            <!-- Plush Fur Texture Underlay -->
+            <div class="fur-texture-overlay"></div>
+            
+            <!-- Bear Ears with realistic plush rims and soft depth -->
+            <div class="plush-ear ear-left"><div class="ear-inner"></div></div>
+            <div class="plush-ear ear-right"><div class="ear-inner"></div></div>
+            
+            <!-- Bear Round Plush Head with Fur Sheen -->
+            <div class="plush-head">
+              <div class="head-sheen"></div>
+              <div class="head-fur-tuft"></div>
+              <div class="plush-blush blush-left"></div>
+              <div class="plush-blush blush-right"></div>
+              <!-- Shiny black glass eyes with realistic double light reflection -->
+              <div class="glass-eye eye-left">
+                <div class="eye-shine-main"></div>
+                <div class="eye-shine-sub"></div>
+              </div>
+              <div class="glass-eye eye-right">
+                <div class="eye-shine-main"></div>
+                <div class="eye-shine-sub"></div>
+              </div>
+              <!-- Soft embroidered plush muzzle, velvet nose and warm smile -->
+              <div class="plush-muzzle">
+                <div class="velvet-nose"></div>
+                <div class="embroidered-mouth"></div>
+              </div>
+            </div>
+
+            <!-- Bear Soft Plush Body & Limbs -->
+            <div class="plush-body">
+              <div class="body-sheen"></div>
+              <div class="plush-belly"></div>
+              <div class="knit-scarf"></div>
+              <!-- Soft plush arms with rounded pads -->
+              <div class="plush-arm arm-left"><div class="paw-cushion"></div></div>
+              <div class="plush-arm arm-right hug-arm-right"><div class="paw-cushion"></div></div>
+              <!-- Soft plush legs with stitched foot pads -->
+              <div class="plush-leg leg-left"><div class="foot-cushion"></div></div>
+              <div class="plush-leg leg-right"><div class="foot-cushion"></div></div>
+            </div>
+          </div>
+
+          <!-- Pulsing Glowing Love Heart & Warm Radiance -->
+          <div class="hug-center-sparkle" id="hug-sparkle">
+            <span class="heart-explosion">💖</span>
+            <span class="orbiting-star s1">✨</span>
+            <span class="orbiting-star s2">✨</span>
+            <span class="orbiting-star s3">🌸</span>
+            <span class="orbiting-star s4">🌹</span>
+          </div>
+
+          <!-- RIGHT BEAR (Minnulu Teddy Bear: Soft Rose Cream Plush) -->
+          <div class="plush-bear bear-minnulu" id="hug-char-right">
+            <!-- Plush Fur Texture Underlay -->
+            <div class="fur-texture-overlay"></div>
+
+            <!-- Bear Ears with rose velvet inner & satin ribbon bow -->
+            <div class="plush-ear ear-left"><div class="ear-inner rose-inner"></div></div>
+            <div class="plush-ear ear-right"><div class="ear-inner rose-inner"></div></div>
+            <div class="satin-bow">🎀</div>
+
+            <!-- Bear Round Plush Head with Fur Sheen -->
+            <div class="plush-head">
+              <div class="head-sheen"></div>
+              <div class="head-fur-tuft"></div>
+              <div class="plush-blush blush-left"></div>
+              <div class="plush-blush blush-right"></div>
+              <!-- Shiny black glass eyes with realistic double light reflection -->
+              <div class="glass-eye eye-left">
+                <div class="eye-shine-main"></div>
+                <div class="eye-shine-sub"></div>
+              </div>
+              <div class="glass-eye eye-right">
+                <div class="eye-shine-main"></div>
+                <div class="eye-shine-sub"></div>
+              </div>
+              <!-- Soft embroidered plush muzzle, velvet nose and warm smile -->
+              <div class="plush-muzzle">
+                <div class="velvet-nose"></div>
+                <div class="embroidered-mouth"></div>
+              </div>
+            </div>
+
+            <!-- Bear Soft Plush Body & Limbs -->
+            <div class="plush-body">
+              <div class="body-sheen"></div>
+              <div class="plush-belly rose-belly"></div>
+              <div class="rose-collar"></div>
+              <!-- Soft plush arms with rounded pads -->
+              <div class="plush-arm arm-left hug-arm-left"><div class="paw-cushion"></div></div>
+              <div class="plush-arm arm-right"><div class="paw-cushion"></div></div>
+              <!-- Soft plush legs with stitched foot pads -->
+              <div class="plush-leg leg-left"><div class="foot-cushion"></div></div>
+              <div class="plush-leg leg-right"><div class="foot-cushion"></div></div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="final-hug-status" id="hug-status">
+          <span class="hug-text-pill">Virtual Hug Activated! 🤗</span>
+        </div>
+
+        <!-- Toast Feedback for Repeat Hugs -->
+        <div id="hug-toast" class="hug-toast hidden" aria-live="polite">
+          <span>One more hug for my Minnulu 🫂❤️</span>
+        </div>
+
+        <!-- Emotional Meaningful Message in Telugu-English -->
+        <div class="final-message-box">
+          <h2 id="scene5-heading" class="final-poetry">
+            "manaki ee godavalu set kavu nanna."<br>
+            <span class="highlight-text">"Eni vachina na Bangarame nuv"</span>
+          </h2>
+        </div>
+
+        <!-- Interaction buttons: Send Love Back / Play Again -->
+        <div class="final-actions">
+          <button id="btn-send-love" class="btn btn-primary btn-love-burst">
+            <span>DHA MANCHIGA UNDAM NANA ❤️</span>
+          </button>
+          
+          <button id="btn-replay" class="btn btn-text">
+            <span>↺ Read from the beginning</span>
+          </button>
+        </div>
+
+        <!-- Floating Love counter feedback for Minnulu (Starts at 0) -->
+        <div id="love-counter" class="love-counter hidden">
+          <span>Hugs sent to Minnulu: <strong id="counter-num">0</strong> 💖</span>
+        </div>
+
+        <div class="card-footer-doodle">
+          <span>"Nuvu enta Dorum una naku na heart anta ne degare untadi nannna."</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

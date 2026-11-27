@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <!-- Radiant Bold Romantic Gradient -->
+    <linearGradient id="heartGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ff4b72"/>
+      <stop offset="40%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+
+    <!-- Bear Ear Fur -->
+    <linearGradient id="earFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff9f0"/>
+      <stop offset="100%" stop-color="#f7e5d0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. CUTE TEDDY BEAR EARS (Behind the Heart lobes) -->
+  <!-- Left Ear -->
+  <circle cx="21" cy="21" r="14" fill="url(#earFur)" stroke="#cf9b78" stroke-width="2.2"/>
+  <circle cx="22" cy="22" r="7.5" fill="#fbcfe8"/>
+
+  <!-- Right Ear -->
+  <circle cx="79" cy="21" r="14" fill="url(#earFur)" stroke="#cf9b78" stroke-width="2.2"/>
+  <circle cx="78" cy="22" r="7.5" fill="#fbcfe8"/>
+
+  <!-- 2. BIG BOLD DOMINANT HEART (Fills from x=4 to x=96, y=14 to y=96) -->
+  <!-- Dark crisp outer stroke for high contrast on light & dark tabs -->
+  <path d="M 50, 31
+           C 40, 10, 4, 12, 4, 43
+           C 4, 66, 32, 82, 50, 96
+           C 68, 82, 96, 66, 96, 43
+           C 96, 12, 60, 10, 50, 31 Z"
+        fill="url(#heartGrad)"
+        stroke="#881337"
+        stroke-width="2.5"
+        stroke-linejoin="round"/>
+
+  <!-- Subtle broken heart crack under the bandage on the right lobe -->
+  <path d="M 64, 24 L 68, 33 L 61, 40 L 66, 50"
+        fill="none"
+        stroke="#7f1d1d"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        opacity="0.8"/>
+
+  <!-- 3. WHITE / SOFT-CREAM APOLOGY BANDAGE (Repairs the broken heart) -->
+  <g transform="translate(64, 37) rotate(-35)">
+    <!-- Bandage shadow -->
+    <rect x="-16" y="-7" width="32" height="14" rx="5" fill="#000000" opacity="0.15" transform="translate(0, 1.5)"/>
+    <!-- Bandage base -->
+    <rect x="-16" y="-7" width="32" height="14" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+    <!-- Bandage tiny air dots -->
+    <circle cx="-10" cy="-2.5" r="0.8" fill="#cbd5e1"/>
+    <circle cx="-10" cy="2.5" r="0.8" fill="#cbd5e1"/>
+    <circle cx="10" cy="-2.5" r="0.8" fill="#cbd5e1"/>
+    <circle cx="10" cy="2.5" r="0.8" fill="#cbd5e1"/>
+    <!-- Red heart patch in the center of the bandage -->
+    <path d="M 0, -2.5
+             C -2, -5, -5, -2, -3, 0.5
+             C -1.5, 2, 0, 3.5, 0, 3.5
+             C 0, 3.5, 1.5, 2, 3, 0.5
+             C 5, -2, 2, -5, 0, -2.5 Z"
+          fill="#f43f5e"/>
+  </g>
+
+  <!-- 4. TEDDY BEAR FACE (Integrated into the center of the heart) -->
+  <!-- Cute glowing cheeks -->
+  <ellipse cx="26" cy="56" rx="6.5" ry="4" fill="#ffccd5" opacity="0.9"/>
+  <ellipse cx="56" cy="56" rx="6.5" ry="4" fill="#ffccd5" opacity="0.9"/>
+
+  <!-- Big glossy soulful dark brown eyes with sparkle -->
+  <!-- Left Eye -->
+  <circle cx="31" cy="48" r="4.2" fill="#261008"/>
+  <circle cx="29.5" cy="46.5" r="1.5" fill="#ffffff"/>
+  <circle cx="32.5" cy="49.5" r="0.7" fill="#ffffff"/>
+
+  <!-- Right Eye -->
+  <circle cx="51" cy="48" r="4.2" fill="#261008"/>
+  <circle cx="49.5" cy="46.5" r="1.5" fill="#ffffff"/>
+  <circle cx="52.5" cy="49.5" r="0.7" fill="#ffffff"/>
+
+  <!-- Cute cream muzzle -->
+  <ellipse cx="41" cy="56" rx="9" ry="7" fill="#fffdfa" stroke="#e8c8b0" stroke-width="0.8"/>
+  <!-- Tiny heart nose -->
+  <path d="M 41, 54
+           C 39.8, 52.8, 38, 53.5, 38.8, 54.8
+           C 39.5, 56, 41, 57, 41, 57
+           C 41, 57, 42.5, 56, 43.2, 54.8
+           C 44, 53.5, 42.2, 52.8, 41, 54 Z"
+        fill="#3e1f14"/>
+  <!-- Gentle shy smile -->
+  <path d="M 39, 58 C 40, 59.2, 42, 59.2, 43, 58"
+        fill="none" stroke="#5a301e" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- 5. GLOSSY HIGHLIGHT on top left lobe of the heart -->
+  <path d="M 14, 32 C 12, 22, 26, 17, 36, 21 C 28, 20, 16, 25, 14, 32 Z"
+        fill="#ffffff" opacity="0.55"/>
+</svg>
